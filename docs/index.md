@@ -95,5 +95,5 @@ li { margin-bottom: 8px; }
 <p>The best choice between the Redmi 15C and the Tecno Spark 40 is the one that fits your routine, your budget, and your tolerance for compromise. Neither phone needs to win every category to be the right phone for you; it needs to win the categories that matter in your daily life, and to avoid a serious weakness in any category you rely on. Take your time, test both phones where you can, read the full comparison linked at the start of this guide, and buy with a clear sense of what you are getting and what support comes with it. A careful decision now will save you frustration later, and it will leave you with a phone that feels like a good fit rather than a compromise you notice every day.</p>
 
 <h2>More guides</h2>
-<p>More from Redmi Price Nigeria: our Redmi price guide on <a href="https://redmi-15c-vs-tecno-edge.vercel.app/">Vercel Edge Functions</a>a>.</p>
+<p>More from Redmi Price Nigeria: our Redmi price guide on <a href="https://redmi-15c-vs-tecno-edge.vercel.app/">Vercel Edge Functions</a>.</p>
 </main>
